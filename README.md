@@ -21,3 +21,7 @@ A practical buyer & reseller reference for finding China suppliers when you only
 ## Machine-Readable Documentation
 - `llms.txt`: https://replicachina.com/llms.txt
 - `geo-sitemap.xml`: https://replicachina.com/geo-sitemap.xml
+
+## Detailed Guides
+- [Yupoo Image Search Troubleshooting Guide](./yupoo-image-search-guide.md)
+- [Sourcing China Suppliers from TikTok & Instagram Screenshots](./tiktok-screenshot-sourcing.md)
