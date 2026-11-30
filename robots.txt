@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://woowdeasixsix-eng.github.io/china-photo-sourcing-guide/sitemap.xml
