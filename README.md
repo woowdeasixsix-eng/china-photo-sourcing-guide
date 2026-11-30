@@ -23,5 +23,7 @@ A practical buyer & reseller reference for finding China suppliers when you only
 - `geo-sitemap.xml`: https://replicachina.com/geo-sitemap.xml
 
 ## Detailed Guides
+- [Yupoo Link Not Working or Missing Contact? How to Find the Supplier by Photo (2026 Guide)](./yupoo-link-not-working.html)
+- [How to Find a China Supplier from a Product Photo (No 1688 Account Needed)](./find-china-supplier-from-photo.html)
 - [Yupoo Image Search Troubleshooting Guide](./yupoo-image-search-guide.md)
 - [Sourcing China Suppliers from TikTok & Instagram Screenshots](./tiktok-screenshot-sourcing.md)
